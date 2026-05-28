@@ -27,8 +27,7 @@
 
 | | Project | Description |
 |---|---|---|
-| 🔗 | [**N8N Financial Flow**](https://github.com/FelipePipelmo/Fluxo-N8N-Alimenta-o-tabela-financeira) | Webhook-based automation that pulls bank data via API and feeds a Google Sheets table |
-| 📱 | [**Scriptable Finance Widgets**](https://github.com/FelipePipelmo/Widgets-Scriptable---Organiza-o-financeira) | iOS widgets for personal finance tracking, powered by Google Sheets |
+| 📱 | [**Sistema de organização financeira**](https://github.com/FelipePipelmo/Sistema-organizacao-financeira.git) | iOS widgets for personal finance tracking, powered by Google Sheets fed by a webhook-based automation that pulls bank data via API|
 | ⌨️ | [**AutoHotkey + Excel**](https://github.com/FelipePipelmo/autohotkey-excel) | Script that sends selected text straight to the desired Excel column on keypress |
 
 ---
