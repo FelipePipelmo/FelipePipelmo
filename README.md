@@ -1,15 +1,26 @@
 ### Hi, I'm Felipe Pipelmo 👋
-
 **Control & Automation Engineering student** focused on building practical automations that connect systems and eliminate repetitive work.
 
 ---
 
 ## ⚙️ Interests
 
-- ⚙️ Process & Industrial Automation
-- 📊 Data Engineering
-- 🔗 API Integrations
-- 🤖 AI Applications
+```mermaid
+mindmap
+  root((Felipe))
+    ⚙️ Automation
+      Process automation
+      Industrial systems
+    📊 Data Engineering
+      Pipelines
+      Structured data
+    🔗 API Integrations
+      Webhooks
+      Third-party APIs
+    🤖 AI Applications
+      Practical use cases
+      Workflow automation
+```
 
 ---
 
@@ -27,7 +38,7 @@
 
 | | Project | Description |
 |---|---|---|
-| 📱 | [**Sistema de organização financeira**](https://github.com/FelipePipelmo/Sistema-organizacao-financeira.git) | iOS widgets for personal finance tracking, powered by Google Sheets fed by a webhook-based automation that pulls bank data via API|
+| 📱 | [**Sistema de organização financeira**](https://github.com/FelipePipelmo/Sistema-organizacao-financeira.git) | iOS widgets for personal finance tracking, powered by Google Sheets fed by a webhook-based automation that pulls bank data via API |
 | ⌨️ | [**AutoHotkey + Excel**](https://github.com/FelipePipelmo/autohotkey-excel) | Script that sends selected text straight to the desired Excel column on keypress |
 
 ---
